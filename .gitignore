@@ -11,9 +11,9 @@ __pycache__/
 haftalar/*/egitmen_notu.md
 
 # Üretilen çıktılar (eval/temel_cizgi/ ve eval/karne.md bilerek git'e girer)
-eval/sonuclar/
-eval/geri_bildirim.csv
-eval/test_seti_adaylari.csv
+# eval/sonuclar/
+# eval/geri_bildirim.csv
+# eval/test_seti_adaylari.csv
 logs/
 data/indeks/
 *.faiss
@@ -21,3 +21,5 @@ data/indeks/
 
 # Claude Code proje talimatları (yerel kalır, GitHub'a gitmez)
 CLAUDE.md
+
+env/
