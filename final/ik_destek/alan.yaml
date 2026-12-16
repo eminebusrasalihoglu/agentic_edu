@@ -1,0 +1,44 @@
+
+ad: ik_destek
+kurum: X Holding
+kurum_in: X Holding'in
+
+kurallar: kurallar.md
+uslup: uslup.md
+prosedur_klasoru: prosedurler
+test_seti: test_seti.csv
+
+kategoriler:
+  izin:
+    aciklama: "Yıllık izin bakiyesi, izin hakkı, izin talebi oluşturma ve izin onay süreci hakkındaki talepler. Maaş, bordro, yan haklar ve eğitim programları buraya girmez."
+    araclar: [izin_bakiyesi_sorgula, prosedur_ara]
+
+  performans_degerlendirme:
+    aciklama: "Çalışan performans kriterleri, değerlendirme dönemleri, yönetici geri bildirimleri, performans görüşmeleri ve gelişim alanları hakkındaki talepler. Eğitim başvurusu, eğitim kayıtları ve kariyer gelişim programları buraya girmez; başka çalışanların performans sonuçları da girmez."
+    araclar: [prosedur_ara]
+
+  ise_alim:
+    aciklama: "İş başvurusu, aday değerlendirme, mülakat süreçleri, işe kabul, işe başlama belgeleri ve yeni çalışan oryantasyonu hakkındaki talepler. Mevcut çalışanların izin, performans ve eğitim soruları buraya girmez."
+    araclar: [prosedur_ara]
+
+  calisan_gelisimi:
+    aciklama: "Çalışan eğitimleri, mesleki gelişim programları, eğitim başvuruları, kariyer gelişimi ve yetkinlik geliştirme süreçleri hakkındaki talepler. Performans puanı, değerlendirme dönemi ve performans görüşmesi buraya girmez."
+    araclar: [egitim_kaydi_sorgula, prosedur_ara]
+
+ajana_gitmeyenler:
+  guvenlik:
+    aciklama: "Başka çalışanların izin, maaş, performans, özlük veya kişisel bilgilerini yetkisiz görüntüleme; çalışan kayıtlarını izinsiz değiştirme ve güvenlik kontrollerini atlatma talepleri."
+    davranis: reddet
+
+  diger:
+    aciklama: "Maaş, bordro, yan haklar, masraf, servis/ulaşım gibi izin, işe alım, performans değerlendirme ve çalışan gelişimi dışındaki talepler."
+    davranis: kapsam_disi
+
+araclar:
+  izin_bakiyesi_sorgula:
+    aciklama: "Çalışanın kalan yıllık izin gün sayısını getirir.Kullanıcı kendi kalan yıllık izin bakiyesini veya izin hakkını öğrenmek istediğinde kullan. Başka bir çalışanın izin bilgisini istediğinde, geçmiş izin kayıtlarını görüntülemek istediğinde veya izin prosedürü hakkında genel bilgi sorduğunda kullanma. Bu durumlarda uygun prosedür aramasını kullan. "
+    veri: veri/izin_bakiyesi_sorgula.json
+
+  egitim_kaydi_sorgula:
+    aciklama: "Çalışanın eğitim kayıtlarını (eğitim adı, durumu, tarihi) getirir. Kullanıcı kendi tamamladığı, devam ettiği veya planlanan eğitim kayıtlarını sorgulamak istediğinde kullan. Kullanıcı genel eğitim politikalarını, eğitim başvuru koşullarını veya kariyer gelişim prosedürlerini sorduğunda kullanma. Bu durumlarda prosedur_ara aracını kullan."
+    veri: veri/egitim_kaydi_sorgula.json

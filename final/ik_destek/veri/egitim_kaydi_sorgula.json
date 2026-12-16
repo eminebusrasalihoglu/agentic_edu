@@ -1,0 +1,27 @@
+[
+  {
+    "kullanici_no": "K0001",
+    "egitimler": [
+      {
+        "egitim_adi": "Etkili İletişim Eğitimi",
+        "durum": "Tamamlandı",
+        "tarih": "2026-10-15"
+      },
+      {
+        "egitim_adi": "Proje Yönetimi Eğitimi",
+        "durum": "Planlandı",
+        "tarih": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "kullanici_no": "K0002",
+    "egitimler": [
+      {
+        "egitim_adi": "Zaman Yönetimi Eğitimi",
+        "durum": "Tamamlandı",
+        "tarih": "2026-09-10"
+      }
+    ]
+  }
+]
